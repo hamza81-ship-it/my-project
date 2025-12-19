@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    position: relative;
+text-align: center;
+height: 555px;
+}
+
+.navbar {
+    background: rgb(0, 0, 0);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border :#8beed4 22px;
+    border-radius: 33px;    
+}
+.logo {
+    color: #cdcaca;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ddddde;
+    font-size: larger;
+}
+
+.container {
+    margin-top: 15px;
+    padding: 22px 26px;
+    background-image: url('../images/bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #1a1a2e; 
+    color: #333;
+    min-height: 72vh;
+    position: relative;
+        border-radius: 33px;    
+}
+
+.about img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #54d7c1;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+
+}
+
+.skill-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.contact-form {
+    margin: 40px auto; 
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #4f46e5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #54d7c1;
+}
+label{
+    color: #ccc;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    margin-top: 3px;
+}
+.hh{  background-image: url("images/bg.jpg");
+  background-size: cover;     
+  background-position: center; 
+  background-repeat: no-repeat;
+  height: 400px;
+text-align:right;
+}
+
+.uu{color: #ccc;
+font-size:larger ;
+}
+.jj{color: #ccc;
+}
+
+.container h2 {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    margin-top: 50px;
+}
+
+.skills-box {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.skill {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.skill:hover {
+    background: #54d7c1;
+font-size: larger;}
